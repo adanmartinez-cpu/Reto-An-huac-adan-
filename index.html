@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b36">
+  <title>IMPULSA AI | Tu talento tiene potencial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="inicio">
+        <span class="brand-mark">I<span>+</span></span>
+        <span><strong>IMPULSA</strong><small>AI · EMPRENDE</small></span>
+      </a>
+      <div class="side-label">MENÚ PRINCIPAL</div>
+      <nav class="nav-menu">
+        <button class="nav-link active" data-view="inicio"><span class="nav-icon">⌂</span> Inicio</button>
+        <button class="nav-link" data-view="precios"><span class="nav-icon">₱</span> Impulsa Precios</button>
+        <button class="nav-link" data-view="diseno"><span class="nav-icon">✦</span> Impulsa Diseño</button>
+        <button class="nav-link" data-view="asesor"><span class="nav-icon">✧</span> Asistente IA</button>
+        <button class="nav-link" data-view="aprende"><span class="nav-icon">▤</span> Academia</button>
+        <button class="nav-link" data-view="crece"><span class="nav-icon">↗</span> Mi crecimiento</button>
+        <button class="nav-link" data-view="planes"><span class="nav-icon">◇</span> Planes</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-orb">✦</div>
+          <strong>Tu negocio puede llegar más lejos.</strong>
+          <p>Aprende, organiza y haz crecer tus ideas.</p>
+          <button class="text-button" data-view="aprende">Explorar academia →</button>
+        </div>
+        <div class="profile">
+          <div class="avatar">A</div>
+          <div><strong id="profileName">Emprendedor</strong><small>Plan gratuito</small></div>
+          <span class="profile-dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="pageName">Inicio</strong></div>
+        <div class="top-actions">
+          <span class="status-pill"><i></i> Plataforma de demostración</span>
+          <button class="top-avatar" title="Perfil">A</button>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="view active" id="view-inicio">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow"><span class="spark">✦</span> TU ESPACIO PARA CRECER</div>
+              <h1>Las grandes ideas<br><span>merecen oportunidades.</span></h1>
+              <p class="lead">Bienvenido a IMPULSA AI. Convierte tus ideas en decisiones inteligentes y lleva tu emprendimiento al siguiente nivel.</p>
+              <button class="primary-btn" data-view="precios">Comenzar a impulsar <span>→</span></button>
+            </div>
+            <div class="hero-art">
+              <div class="hero-glow"></div>
+              <div class="hero-card card-back">IDEAS + TECNOLOGÍA</div>
+              <div class="hero-card card-front"><div class="mini-logo">I<span>+</span></div><div class="hero-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><strong>Tu siguiente paso<br>empieza aquí.</strong><small>CRECE CON PROPÓSITO</small></div>
+              <div class="float-chip chip-one">✦ Inteligencia artificial</div>
+              <div class="float-chip chip-two">↗ Nuevas oportunidades</div>
+            </div>
+          </div>
+
+          <div class="section-heading"><div><div class="eyebrow">TU CENTRO DE CONTROL</div><h2>¿Qué quieres impulsar hoy?</h2></div><span class="muted">Herramientas para tu negocio</span></div>
+          <div class="tool-grid">
+            <button class="tool-card blue" data-view="precios"><span class="tool-symbol">₱</span><span class="tool-arrow">↗</span><strong>Calcula tus precios</strong><p>Conoce tus costos, precio sugerido y ganancia estimada.</p><small>IMPULSA PRECIOS</small></button>
+            <button class="tool-card violet" data-view="diseno"><span class="tool-symbol">✦</span><span class="tool-arrow">↗</span><strong>Crea publicidad</strong><p>Genera ideas de anuncios y textos para tus productos.</p><small>IMPULSA DISEÑO</small></button>
+            <button class="tool-card mint" data-view="asesor"><span class="tool-symbol">✧</span><span class="tool-arrow">↗</span><strong>Consulta a tu asistente</strong><p>Encuentra orientación para los retos de tu emprendimiento.</p><small>ASISTENTE IA</small></button>
+            <button class="tool-card orange" data-view="aprende"><span class="tool-symbol">▤</span><span class="tool-arrow">↗</span><strong>Aprende algo nuevo</strong><p>Explora lecciones breves de finanzas y marketing.</p><small>IMPULSA APRENDE</small></button>
+          </div>
+          <div class="bottom-grid">
+            <div class="panel progress-panel"><div class="panel-top"><div><div class="eyebrow">TU AVANCE</div><h3>Tu camino emprendedor</h3></div><span class="soft-tag">DEMO</span></div><div class="progress-line"><span id="progressBar"></span></div><div class="progress-meta"><strong id="progressText">0% completado</strong><span>Completa herramientas y lecciones</span></div><button class="text-button" data-view="crece">Ver mi crecimiento →</button></div>
+            <div class="quote-panel"><div class="quote-mark">“</div><p>Emprender no es tener todas las respuestas; es aprender a dar el siguiente paso.</p><small>EL FUTURO SE CONSTRUYE CON OPORTUNIDADES</small></div>
+          </div>
+        </div>
+
+        <div class="view" id="view-precios">
+          <div class="page-intro"><div class="eyebrow">HERRAMIENTA INTELIGENTE · 01</div><h1>Impulsa <span>Precios.</span></h1><p>Calcula cuánto te cuesta crear un producto y explora un precio de venta que considere tu margen.</p></div>
+          <div class="two-col">
+            <div class="panel form-panel"><h3>Cuéntanos sobre tu producto</h3><p class="muted">Ingresa los costos de una unidad o receta completa.</p>
+              <label>Nombre del producto<input id="productName" placeholder="Ej. Pastel de chocolate"></label>
+              <div class="field-row"><label>Costo de materiales ($)<input id="materialCost" type="number" min="0" step="0.01" placeholder="0.00"></label><label>Otros costos ($)<input id="otherCost" type="number" min="0" step="0.01" placeholder="0.00"></label></div>
+              <div class="field-row"><label>Unidades producidas<input id="units" type="number" min="1" value="1"></label><label>Margen deseado (%)<input id="margin" type="number" min="0" max="300" value="35"></label></div>
+              <button class="primary-btn full" id="calculateBtn">Calcular precio sugerido <span>✦</span></button>
+              <p class="tiny-note">Estimación educativa. Considera también impuestos, comisiones, tiempo de trabajo y precios de tu mercado.</p>
+            </div>
+            <div class="panel result-panel"><div class="result-icon">₱</div><div class="eyebrow">RESULTADO ESTIMADO</div><h3 id="resultProduct">Tu producto</h3><div class="result-price" id="suggestedPrice">$0.00</div><p class="muted">Precio sugerido por unidad</p><div class="result-breakdown"><div><span>Costo por unidad</span><strong id="unitCost">$0.00</strong></div><div><span>Ganancia estimada por unidad</span><strong class="green-text" id="unitProfit">$0.00</strong></div></div><div class="result-tip" id="priceTip">Completa los datos y selecciona calcular para obtener una estimación.</div></div>
+          </div>
+        </div>
+
+        <div class="view" id="view-diseno">
+          <div class="page-intro"><div class="eyebrow">CREATIVIDAD CON IA · 02</div><h1>Impulsa <span>Diseño.</span></h1><p>Prepara una idea de publicación para presentar tus productos de forma clara y atractiva.</p></div>
+          <div class="two-col design-layout">
+            <div class="panel form-panel"><h3>Diseñemos tu publicación</h3><label>¿Qué vendes?<input id="designProduct" placeholder="Ej. Galletas artesanales"></label><label>¿Qué hace especial a tu producto?<textarea id="designDetails" rows="4" placeholder="Ej. Hechas en casa, con ingredientes frescos..."></textarea></label><label>Estilo de comunicación<select id="designStyle"><option>Elegante y profesional</option><option>Juvenil y divertido</option><option>Cálido y cercano</option><option>Minimalista</option></select></label><button class="primary-btn full" id="designBtn">Crear idea publicitaria <span>✦</span></button><p class="tiny-note">Esta versión genera una propuesta de texto de demostración; no crea imágenes reales.</p></div>
+            <div class="panel preview-panel"><div class="preview-head"><span class="eyebrow">VISTA PREVIA DE TU IDEA</span><span class="soft-tag">SOCIAL POST</span></div><div class="social-preview"><div class="preview-brand">IMPULSA <b>CREATIVIDAD</b></div><div class="preview-art">✦</div><h2 id="adHeadline">Tu producto merece ser conocido.</h2><p id="adBody">Aquí aparecerá una propuesta de texto para compartir tu producto con tus futuros clientes.</p><div class="preview-cta" id="adCta">¡Conócelo hoy!</div></div><button class="secondary-btn full" id="copyAdBtn">Copiar texto de publicación</button></div>
+          </div>
+        </div>
+
+        <div class="view" id="view-asesor">
+          <div class="page-intro"><div class="eyebrow">ORIENTACIÓN PARA EMPRENDER · 03</div><h1>Tu asistente <span>IMPULSA.</span></h1><p>Un espacio para ordenar ideas y recibir orientación inicial sobre tu negocio.</p></div>
+          <div class="chat-panel panel"><div class="chat-header"><div class="assistant-avatar">✦</div><div><strong>Asistente IMPULSA</strong><small><i></i> Modo de demostración</small></div><span class="soft-tag">IA DEMO</span></div><div class="chat-messages" id="chatMessages"><div class="message assistant">¡Hola! Soy el asistente de IMPULSA AI. Puedo darte ideas iniciales sobre precios, clientes, promoción y organización. ¿Qué te gustaría mejorar de tu emprendimiento?</div></div><div class="suggestions"><button class="suggestion">¿Cómo consigo mis primeros clientes?</button><button class="suggestion">¿Cómo organizo mis gastos?</button><button class="suggestion">Dame ideas para promocionarme</button></div><form class="chat-input" id="chatForm"><input id="chatInput" placeholder="Escribe tu pregunta..." autocomplete="off"><button class="send-btn" aria-label="Enviar">➤</button></form><p class="tiny-note">Las respuestas son ejemplos programados, no asesoría financiera profesional ni una conexión con un modelo de IA real.</p></div>
+        </div>
+
+        <div class="view" id="view-aprende">
+          <div class="page-intro"><div class="eyebrow">APRENDE A TU RITMO · 04</div><h1>Impulsa <span>Aprende.</span></h1><p>Conocimientos prácticos para tomar mejores decisiones y fortalecer tu emprendimiento.</p></div>
+          <div class="course-grid">
+            <article class="course-card"><div class="course-art art-blue">₱<span>01</span></div><div class="course-info"><span class="course-tag">FINANZAS BÁSICAS · 5 MIN</span><h3>Conoce tus costos</h3><p>Identifica costos, gastos y la diferencia entre vender y ganar.</p><button class="text-button lesson-btn" data-lesson="costos">Comenzar lección →</button></div></article>
+            <article class="course-card"><div class="course-art art-violet">◎<span>02</span></div><div class="course-info"><span class="course-tag">MARKETING · 6 MIN</span><h3>Conoce a tus clientes</h3><p>Aprende a identificar a quién le puede interesar tu producto.</p><button class="text-button lesson-btn" data-lesson="clientes">Comenzar lección →</button></div></article>
+            <article class="course-card"><div class="course-art art-mint">↗<span>03</span></div><div class="course-info"><span class="course-tag">ORGANIZACIÓN · 4 MIN</span><h3>Planea tus metas</h3><p>Transforma una idea grande en acciones pequeñas y medibles.</p><button class="text-button lesson-btn" data-lesson="metas">Comenzar lección →</button></div></article>
+          </div>
+          <div class="panel lesson-box" id="lessonBox"><div class="eyebrow">TU PRIMER APRENDIZAJE</div><h3>Un negocio crece cuando conoce sus números.</h3><p>El costo es lo que necesitas invertir para elaborar o conseguir tu producto. El precio es lo que cobras al venderlo. La diferencia entre ambos no siempre es ganancia: también debes considerar otros gastos, tu tiempo y posibles comisiones.</p><button class="primary-btn" id="completeLesson">Marcar lección como completada ✓</button></div>
+        </div>
+
+        <div class="view" id="view-crece">
+          <div class="page-intro"><div class="eyebrow">MIDE TUS AVANCES · 05</div><h1>Mi <span>crecimiento.</span></h1><p>Revisa tu actividad dentro de IMPULSA AI y define tu siguiente objetivo.</p></div>
+          <div class="stats-grid"><div class="stat-card"><span>Herramientas utilizadas</span><strong id="toolsUsed">0</strong><small>En esta demostración</small></div><div class="stat-card"><span>Lecciones completadas</span><strong id="lessonsDone">0</strong><small>De 3 disponibles</small></div><div class="stat-card"><span>Progreso general</span><strong id="growthPercent">0%</strong><small>Actividad de aprendizaje</small></div></div>
+          <div class="panel growth-panel"><div class="panel-top"><div><div class="eyebrow">TU SIGUIENTE META</div><h3>Construye tu camino paso a paso.</h3></div><span class="soft-tag">PANEL PERSONAL</span></div><div class="big-progress"><div id="growthBar"></div></div><p id="growthMessage">Empieza utilizando una herramienta o completando una lección.</p><div class="goal-list"><div><span class="goal-check">01</span><div><strong>Calcula el precio de un producto</strong><small>Usa Impulsa Precios para conocer tus costos.</small></div><span class="goal-status" id="goalPrice">Pendiente</span></div><div><span class="goal-check">02</span><div><strong>Crea una publicación</strong><small>Prepara un mensaje para tus clientes.</small></div><span class="goal-status" id="goalDesign">Pendiente</span></div><div><span class="goal-check">03</span><div><strong>Completa una lección</strong><small>Aprende algo nuevo para tu negocio.</small></div><span class="goal-status" id="goalLesson">Pendiente</span></div></div></div>
+          <p class="tiny-note">Los indicadores muestran actividad local de esta demostración. No representan resultados económicos reales de un negocio.</p>
+        </div>
+
+        <div class="view" id="view-planes">
+          <div class="page-intro center-intro"><div class="eyebrow">CRECE A TU MANERA</div><h1>Un plan para cada <span>etapa.</span></h1><p>Comienza gratis y elige herramientas adicionales cuando tu emprendimiento esté listo.</p></div>
+          <div class="plans-grid">
+            <article class="plan-card"><div class="plan-label">PARA COMENZAR</div><h3>Inicial</h3><p class="plan-description">Conoce la plataforma y organiza tus primeras ideas.</p><div class="plan-price">Gratis</div><small class="price-period">Siempre</small><ul><li>✓ Calculadora básica de precios</li><li>✓ Acceso a lecciones introductorias</li><li>✓ Ideas publicitarias de demostración</li><li>✓ Panel de progreso básico</li></ul><button class="secondary-btn full plan-select" data-plan="Inicial">Plan actual / Seleccionar</button></article>
+            <article class="plan-card featured"><div class="popular-label">MÁS ELEGIDO</div><div class="plan-label">PARA EMPRENDER</div><h3>Emprendedor</h3><p class="plan-description">Más herramientas para profesionalizar tu negocio.</p><div class="plan-price">$79 <small>MXN</small></div><small class="price-period">por mes · precio propuesto</small><ul><li>✓ Todo lo del plan Inicial</li><li>✓ Plantillas avanzadas de promoción</li><li>✓ Historial de cálculos</li><li>✓ Rutas de aprendizaje completas</li><li>✓ Orientación ampliada con IA (futura)</li></ul><button class="primary-btn full plan-select" data-plan="Emprendedor">Elegir Emprendedor</button></article>
+            <article class="plan-card"><div class="plan-label">PARA CONSOLIDAR</div><h3>Profesional</h3><p class="plan-description">Más capacidad para organizar y analizar tu crecimiento.</p><div class="plan-price">$149 <small>MXN</small></div><small class="price-period">por mes · precio propuesto</small><ul><li>✓ Todo lo del plan Emprendedor</li><li>✓ Reportes de negocio ampliados</li><li>✓ Más proyectos y productos</li><li>✓ Herramientas avanzadas (futuras)</li><li>✓ Soporte prioritario (futuro)</li></ul><button class="secondary-btn full plan-select" data-plan="Profesional">Elegir Profesional</button></article>
+          </div>
+          <div class="institution-note"><div class="institution-icon">▦</div><div><strong>¿Eres una escuela o institución?</strong><p>IMPULSA AI también propone licencias institucionales para acercar herramientas de emprendimiento a comunidades educativas y programas de formación.</p></div><span class="soft-tag">MODELO B2B</span></div>
+          <p class="tiny-note centered">Los precios y beneficios son una propuesta de modelo de negocio para el proyecto escolar. Esta demostración no procesa pagos ni activa suscripciones.</p>
+        </div>
+      </section>
+      <footer class="footer"><span>© 2026 IMPULSA AI</span><span>Innovación con propósito · ODS 10: Reducción de las desigualdades</span><span>Prototipo académico</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
